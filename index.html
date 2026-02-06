@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Mouni Kavlani - Medical Student at AIIMS Jodhpur. A future healer with a pure heart and brilliant mind.">
+    <meta name="keywords" content="Mouni Kavlani, AIIMS Jodhpur, Medical Student, Healthcare, Future Doctor">
+    <meta name="author" content="Mouni Kavlani">
+    <title>Mouni Kavlani | Future Healer | AIIMS Jodhpur</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Floating Particles Background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Floating Medical Symbols -->
+    <div class="medical-symbols" id="medicalSymbols">
+        <!-- DNA Helix -->
+        <div class="medical-symbol dna-helix" style="left: 10%; top: 20%;">
+            <svg viewBox="0 0 40 80" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M10 10 Q20 15, 30 10" />
+                <path d="M10 25 Q20 20, 30 25" />
+                <path d="M10 40 Q20 45, 30 40" />
+                <path d="M10 55 Q20 50, 30 55" />
+                <path d="M10 70 Q20 75, 30 70" />
+                <line x1="10" y1="10" x2="10" y2="70" />
+                <line x1="30" y1="10" x2="30" y2="70" />
+            </svg>
+        </div>
+
+        <!-- Molecule -->
+        <div class="medical-symbol molecule" style="right: 15%; top: 30%;">
+            <svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="30" cy="10" r="6" fill="currentColor" opacity="0.3" />
+                <circle cx="15" cy="35" r="6" fill="currentColor" opacity="0.3" />
+                <circle cx="45" cy="35" r="6" fill="currentColor" opacity="0.3" />
+                <circle cx="30" cy="50" r="6" fill="currentColor" opacity="0.3" />
+                <line x1="30" y1="16" x2="18" y2="29" />
+                <line x1="30" y1="16" x2="42" y2="29" />
+                <line x1="21" y1="35" x2="39" y2="35" />
+                <line x1="15" y1="41" x2="30" y2="44" />
+                <line x1="45" y1="41" x2="30" y2="44" />
+            </svg>
+        </div>
+
+        <!-- Pill -->
+        <div class="medical-symbol pill" style="left: 80%; top: 60%;">
+            <svg viewBox="0 0 40 20" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="1" y="1" width="38" height="18" rx="9" fill="currentColor" opacity="0.1" />
+                <line x1="20" y1="0" x2="20" y2="20" />
+            </svg>
+        </div>
+
+        <!-- Blood Cell -->
+        <div class="medical-symbol blood-cell" style="left: 20%; bottom: 25%;">
+            <svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="15" cy="15" r="12" fill="currentColor" opacity="0.1" />
+                <circle cx="15" cy="15" r="6" fill="currentColor" opacity="0.2" />
+            </svg>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">
+            <svg class="logo-medical-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7V2z" />
+            </svg>
+            <span class="logo-text">मौनी</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-gradient"></div>
+        <!-- ECG Heartbeat Line -->
+        <div class="ecg-line">
+            <svg viewBox="0 0 1000 100" preserveAspectRatio="none">
+                <path d="M0,50 L200,50 L220,20 L240,80 L260,30 L280,50 L1000,50" stroke="rgba(183, 110, 121, 0.15)"
+                    stroke-width="2" fill="none" class="ecg-path" />
+            </svg>
+        </div>
+        <div class="hero-content">
+            <div class="hero-image-container">
+                <div class="image-glow"></div>
+                <div class="image-frame">
+                    <img src="public/puresoul.jpg" alt="Mouni Kavlani" class="hero-image">
+                </div>
+                <div class="floating-elements">
+                    <div class="float-element" style="--delay: 0s; --x: -80px; --y: -60px;">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path
+                                d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                        </svg>
+                    </div>
+                    <div class="float-element medical-icon" style="--delay: 0.5s; --x: 90px; --y: -40px;">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <!-- Stethoscope -->
+                            <path d="M12 2v10a4 4 0 0 1-8 0V5a1 1 0 0 1 1-1h2M20 5a1 1 0 0 0-1-1h-2" />
+                            <circle cx="18" cy="12" r="2" />
+                            <path d="M18 14v2a4 4 0 0 1-4 4h-2a4 4 0 0 1-4-4v-2" />
+                        </svg>
+                    </div>
+                    <div class="float-element medical-icon" style="--delay: 1s; --x: 70px; --y: 80px;">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <!-- Medical Cross -->
+                            <path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7V2z" />
+                        </svg>
+                    </div>
+                    <div class="float-element" style="--delay: 1.5s; --x: -70px; --y: 70px;">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-text">
+                <p class="namaste" id="namaste">नमस्ते</p>
+                <h1 class="hero-title">
+                    <span class="title-line">I'm</span>
+                    <span class="name-highlight">Mouni Kavlani</span>
+                </h1>
+                <p class="hero-subtitle">
+                    <span class="typewriter" id="typewriter"></span>
+                    <span class="cursor">|</span>
+                </p>
+                <p class="hero-description">
+                    A <span class="highlight-text">radiant soul</span> with a heart that beats for healing and a mind
+                    that shines with brilliance.
+                    Mouni embodies the rare combination of <em>exceptional intelligence, unwavering compassion</em>, and
+                    that infectious warmth
+                    that lights up every room she enters. Currently pursuing her calling at <strong>AIIMS
+                        Jodhpur</strong>, she transforms
+                    every challenge into an opportunity to grow, inspire, and make a difference in the lives she
+                    touches.
+                </p>
+                <div class="hero-qualities">
+                    <div class="quality-badge">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M12 8v4l3 3" />
+                        </svg>
+                        <span>Dedicated</span>
+                    </div>
+                    <div class="quality-badge">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path
+                                d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                        </svg>
+                        <span>Compassionate</span>
+                    </div>
+                    <div class="quality-badge">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        <span>Brilliant</span>
+                    </div>
+                </div>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                        Get in Touch
+                    </a>
+                    <a href="#education" class="btn btn-secondary">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                            <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                        </svg>
+                        My Journey
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education">
+        <div class="section-header">
+            <h2 class="section-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="section-icon">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                    <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+                Educational Journey
+            </h2>
+            <p class="section-subtitle">From curious student to aspiring healer — every step a milestone</p>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-marker">
+                    <div class="marker-dot"></div>
+                    <div class="marker-line"></div>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-card featured">
+                        <div class="card-body">
+                            <span class="card-date">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                                    <line x1="16" y1="2" x2="16" y2="6" />
+                                    <line x1="8" y1="2" x2="8" y2="6" />
+                                    <line x1="3" y1="10" x2="21" y2="10" />
+                                </svg>
+                                Sep 2024 - Present
+                            </span>
+                            <div class="card-header-row">
+                                <div class="card-logo">
+                                    <img src="public/AIIMS Jodhpur.jpg" alt="AIIMS Jodhpur">
+                                </div>
+                                <h3 class="card-title">AIIMS Jodhpur</h3>
+                            </div>
+                            <p class="card-degree">NEET UG | Medicinal and Pharmaceutical Chemistry</p>
+                            <p class="card-description">
+                                Embarking on a prestigious journey at one of India's premier medical institutions,
+                                where excellence meets dedication in the pursuit of medical knowledge.
+                            </p>
+                            <div class="card-badge current">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 6 12 12 16 14" />
+                                </svg>
+                                Currently Pursuing
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-aos="fade-left">
+                <div class="timeline-marker">
+                    <div class="marker-dot"></div>
+                    <div class="marker-line"></div>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-card">
+                        <div class="card-body">
+                            <span class="card-date">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                                    <line x1="16" y1="2" x2="16" y2="6" />
+                                    <line x1="8" y1="2" x2="8" y2="6" />
+                                    <line x1="3" y1="10" x2="21" y2="10" />
+                                </svg>
+                                Senior Secondary
+                            </span>
+                            <div class="card-header-row">
+                                <div class="card-logo">
+                                    <img src="public/DDPS.jpg" alt="DDPS Kota">
+                                </div>
+                                <h3 class="card-title">Disha Delphi Public School, Kota</h3>
+                            </div>
+                            <p class="card-degree">PCMB Stream</p>
+                            <div class="achievement-badge">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="8" r="6" />
+                                    <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+                                </svg>
+                                <span class="score">93%</span>
+                            </div>
+                            <p class="card-description">
+                                A brilliant academic record showcasing dedication and intellectual prowess in the
+                                sciences.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-marker">
+                    <div class="marker-dot"></div>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-card">
+                        <div class="card-body">
+                            <span class="card-date">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                                    <line x1="16" y1="2" x2="16" y2="6" />
+                                    <line x1="8" y1="2" x2="8" y2="6" />
+                                    <line x1="3" y1="10" x2="21" y2="10" />
+                                </svg>
+                                Secondary School
+                            </span>
+                            <div class="card-header-row">
+                                <div class="card-logo">
+                                    <img src="public/DDPS.jpg" alt="DDPS Kota">
+                                </div>
+                                <h3 class="card-title">Disha Delphi Public School, Kota</h3>
+                            </div>
+                            <p class="card-degree">Foundation Years</p>
+                            <div class="achievement-badge">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="8" r="6" />
+                                    <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+                                </svg>
+                                <span class="score">94%</span>
+                            </div>
+                            <p class="card-description">
+                                Building strong foundations with exceptional grades that set the stage for a remarkable
+                                journey ahead.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Heartbeat Divider -->
+    <div class="heartbeat-divider">
+        <svg viewBox="0 0 1200 60" preserveAspectRatio="none">
+            <path d="M0,30 L300,30 L320,10 L340,50 L360,15 L380,30 L900,30" stroke="url(#heartbeat-gradient)"
+                stroke-width="2.5" fill="none" class="heartbeat-path" />
+            <defs>
+                <linearGradient id="heartbeat-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#4a90a4;stop-opacity:0.3" />
+                    <stop offset="50%" style="stop-color:#e74c3c;stop-opacity:0.8" />
+                    <stop offset="100%" style="stop-color:#5d9b7c;stop-opacity:0.3" />
+                </linearGradient>
+            </defs>
+        </svg>
+    </div>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience">
+        <div class="section-header">
+            <h2 class="section-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="section-icon">
+                    <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                </svg>
+                Clinical Experience
+            </h2>
+            <p class="section-subtitle">Where the theory meets the heartbeat of real medicine</p>
+        </div>
+
+        <div class="experience-grid">
+            <div class="experience-card featured-experience" data-aos="zoom-in">
+                <div class="exp-icon-container">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path
+                            d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                    </svg>
+                    <div class="pulse-ring"></div>
+                </div>
+                <div class="exp-content">
+                    <h3 class="exp-title">Operation Theatre Experience</h3>
+                    <p class="exp-subtitle">Cardiac Surgery Assistance | AIIMS Jodhpur</p>
+                    <div class="exp-story">
+                        <p>
+                            In a moment that would define her path, Mouni was <strong>handpicked among her
+                                peers</strong>
+                            for an extraordinary privilege — <strong>three performances in the Operation
+                                Theatre</strong>
+                            alongside Distinguished surgeons. With grace under pressure and an innate calm that belies
+                            her
+                            years, she witnessed and assisted in the delicate surgical treatment of <em>Arrhythmia
+                                Syndrome</em>,
+                            where skilled hands restore rhythm to faltering hearts.
+                        </p>
+                        <blockquote class="exp-quote">
+                            "In that sterile sanctuary of healing, surrounded by the quiet symphony of beeping monitors
+                            and steady hands at work, Mouni discovered her truth — this wasn't just her calling;
+                            it was where her brilliant mind and compassionate heart perfectly aligned."
+                        </blockquote>
+                    </div>
+                    <div class="exp-tags">
+                        <span class="tag">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                            </svg>
+                            Cardiac Surgery
+                        </span>
+                        <span class="tag">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M12 8v4l3 3" />
+                            </svg>
+                            Arrhythmia
+                        </span>
+                        <span class="tag">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                <circle cx="9" cy="7" r="4" />
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                            </svg>
+                            Team Surgery
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="experience-card" data-aos="fade-up">
+                <div class="exp-icon-container research">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path
+                            d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18" />
+                    </svg>
+                </div>
+                <div class="exp-content">
+                    <h3 class="exp-title">Clinical Research Intern</h3>
+                    <p class="exp-subtitle">AIIMS Jodhpur</p>
+                    <p class="exp-description">
+                        Contributing to cutting-edge medical research at one of India's premier institutions,
+                        learning the science behind healing and the art of evidence-based medicine.
+                    </p>
+                    <div class="exp-tags">
+                        <span class="tag">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8" />
+                                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                            </svg>
+                            Research
+                        </span>
+                        <span class="tag">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                <polyline points="14 2 14 8 20 8" />
+                                <line x1="16" y1="13" x2="8" y2="13" />
+                                <line x1="16" y1="17" x2="8" y2="17" />
+                            </svg>
+                            Data Analysis
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="section-header">
+            <h2 class="section-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="section-icon">
+                    <polygon
+                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                </svg>
+                Skills & Expertise
+            </h2>
+            <p class="section-subtitle">The toolkit of a future healer</p>
+        </div>
+
+        <div class="skills-container">
+            <div class="skill-category" data-aos="fade-up">
+                <div class="category-header">
+                    <div class="category-icon clinical">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                        </svg>
+                    </div>
+                    <h3>Clinical Skills</h3>
+                </div>
+                <div class="skills-list">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Patient Care & Assessment</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--progress: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Medical History Taking</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--progress: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Basic Life Support (BLS)</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--progress: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Surgical Assistance</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--progress: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                <div class="category-header">
+                    <div class="category-icon research">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="11" cy="11" r="8" />
+                            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                        </svg>
+                    </div>
+                    <h3>Research & Academic</h3>
+                </div>
+                <div class="skills-list">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Clinical Research Methods</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--progress: 78%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Data Analysis & Interpretation</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--progress: 82%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Medical Literature Review</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--progress: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Pharmaceutical Chemistry</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--progress: 88%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                <div class="category-header">
+                    <div class="category-icon soft">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </div>
+                    <h3>Soft Skills</h3>
+                </div>
+                <div class="skills-list">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Empathy & Compassion</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--progress: 95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Communication</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--progress: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Team Collaboration</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--progress: 88%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Critical Thinking</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--progress: 92%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="section-header">
+            <h2 class="section-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="section-icon">
+                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                </svg>
+                Projects & Initiatives
+            </h2>
+            <p class="section-subtitle">Making a difference, one initiative at a time</p>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card" data-aos="fade-up">
+                <div class="project-image">
+                    <div class="project-overlay">
+                        <div class="overlay-content">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8" />
+                                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                                <line x1="11" y1="8" x2="11" y2="14" />
+                                <line x1="8" y1="11" x2="14" y2="11" />
+                            </svg>
+                            <span>View Details</span>
+                        </div>
+                    </div>
+                    <div class="project-placeholder">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <path
+                                d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                            <path d="M12 8v4" />
+                            <path d="M10 12h4" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <div class="project-tags">
+                        <span class="project-tag">Healthcare</span>
+                        <span class="project-tag">Community</span>
+                    </div>
+                    <h3 class="project-title">Community Health Awareness Initiative</h3>
+                    <p class="project-description">
+                        A comprehensive health awareness program aimed at educating rural communities
+                        about preventive healthcare, hygiene practices, and early disease detection.
+                        Organized free health camps and distributed educational materials.
+                    </p>
+                    <div class="project-stats">
+                        <div class="stat">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                <circle cx="9" cy="7" r="4" />
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                            </svg>
+                            <span>500+ People Reached</span>
+                        </div>
+                        <div class="stat">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                                <line x1="16" y1="2" x2="16" y2="6" />
+                                <line x1="8" y1="2" x2="8" y2="6" />
+                                <line x1="3" y1="10" x2="21" y2="10" />
+                            </svg>
+                            <span>3 Camps Organized</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="section-header">
+            <h2 class="section-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="section-icon">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                </svg>
+                Let's Connect
+            </h2>
+            <p class="section-subtitle">I'd love to hear from you</p>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-info" data-aos="fade-right">
+                <div class="info-card">
+                    <h3>Get in Touch</h3>
+                    <p>Whether you want to discuss healthcare, collaborate on research, or just say hello — my inbox is
+                        always open!</p>
+
+                    <div class="contact-links">
+                        <a href="mailto:mounikavlani1803@gmail.com" class="contact-link">
+                            <div class="link-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                            </div>
+                            <div class="link-text">
+                                <span class="link-label">Email</span>
+                                <span class="link-value">mounikavlani1803@gmail.com</span>
+                            </div>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/mouni-kavlani-b1a70530a/" target="_blank"
+                            rel="noopener noreferrer" class="contact-link">
+                            <div class="link-icon linkedin">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                    <rect x="2" y="9" width="4" height="12" />
+                                    <circle cx="4" cy="4" r="2" />
+                                </svg>
+                            </div>
+                            <div class="link-text">
+                                <span class="link-label">LinkedIn</span>
+                                <span class="link-value">Mouni Kavlani</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="location-info">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                        <span>AIIMS Jodhpur, Rajasthan, India</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-container" data-aos="fade-left">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder=" ">
+                        <label for="name">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                                <circle cx="12" cy="7" r="4" />
+                            </svg>
+                            Your Name
+                        </label>
+                        <div class="input-line"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder=" ">
+                        <label for="email">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                            Your Email
+                        </label>
+                        <div class="input-line"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" required placeholder=" ">
+                        <label for="subject">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="4" y1="9" x2="20" y2="9" />
+                                <line x1="4" y1="15" x2="20" y2="15" />
+                                <line x1="10" y1="3" x2="8" y2="21" />
+                                <line x1="16" y1="3" x2="14" y2="21" />
+                            </svg>
+                            Subject
+                        </label>
+                        <div class="input-line"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="4" required placeholder=" "></textarea>
+                        <label for="message">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                            </svg>
+                            Your Message
+                        </label>
+                        <div class="input-line"></div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <span class="btn-text">Send Message</span>
+                        <span class="btn-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13" />
+                                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                            </svg>
+                        </span>
+                        <span class="btn-loading">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                            </svg>
+                        </span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-quote">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path
+                        d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V21c0 1 0 1 1 1z" />
+                    <path
+                        d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z" />
+                </svg>
+                <p>"The best way to find yourself is to lose yourself in the service of others."</p>
+                <span class="quote-author">— Mahatma Gandhi</span>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p class="copyright">
+                    Made with
+                    <svg viewBox="0 0 24 24" fill="currentColor" class="heart-icon">
+                        <path
+                            d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                    </svg>
+                    for <span class="footer-name">Mouni Kavlani</span>
+                </p>
+                <p class="footer-tagline">A Pure Soul, Destined to Heal</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
