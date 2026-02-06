@@ -1,0 +1,9 @@
+{
+    "outputDirectory": ".",
+    "redirects": [
+        {
+            "source": "/",
+            "destination": "/index.html"
+        }
+    ]
+}
